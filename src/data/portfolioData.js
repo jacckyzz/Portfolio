@@ -1,296 +1,284 @@
 // ============================================================
-// portfolioData.js — Centralized configuration for Md Yusuf's Portfolio
+// portfolioData.js — Centralized configuration for Sampada Agutale's Portfolio
 // All external links, personal info, and content in one place.
 // Update this file to change any content across the entire site.
 // ============================================================
 
 export const personalInfo = {
-  name: "Md Yusuf",
-  firstName: "Md Yusuf",
-  brandName: "Md Yusuf",
-  title: "Full Stack & Java Developer",
-  location: "Bhopal, India",
-  phone: "+91 99396-08743",
+  name: "Sampada Agutale",
+  firstName: "Sampada",
+  brandName: "Sampada Agutale",
+  title: "Software Engineer",
+  location: "Nagpur, India",
+  phone: "+91 9322830852",
   emails: {
-    primary: "mdyusufcse096@iesuniversity.ac.in",
-    secondary: "yusuf.rgpv@gmail.com",
+    primary: "24sampadaagutale24@gmail.com",
+    secondary: "24sampadaagutale24@gmail.com",
   },
   summary:
-    "Aspiring software engineer and motivated B.Tech Computer Science student with solid skills in Java, Spring Boot, React, and Python. Passionate about building scalable full-stack applications with clean architecture and modern tech stacks.",
-  resumeUrl: "/Md_Yusuf_Resume_2026.pdf",
+    "Software Engineer focused on building scalable web applications, integrating intelligent AI models, and developing full-stack IoT solutions. By combining robust backend development with real-time data automation, I design end-to-end applications that solve complex, real-world problems.",
+  resumeUrl: "/Sampada_Agutale_Resume.pdf",
 };
 
 export const socialLinks = {
-  github: "https://github.com/mdyusuf0",
-  linkedin: "https://linkedin.com/in/mdyusuf0",
-  instagram: "https://instagram.com/heyyusuffff",
+  github: "https://github.com/sampadaagutale",
+  linkedin: "https://www.linkedin.com/in/sampadaagutale",
 };
 
 export const heroContent = {
-  greeting: "Hi, I'm Md Yusuf",
-  titleHighlight: "Full Stack & Java Developer",
+  greeting: "Hi, I'm Sampada Agutale",
+  titleHighlight: "Software Engineer",
   subtitle:
-    "I build fast, scalable applications using Java, Spring Boot, MERN Stack, and Python.",
+    "I build scalable web applications, integrate intelligent AI models, and engineer full-stack IoT solutions — bridging digital intelligence with physical systems.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
-    href: "mailto:mdyusufcse096@iesuniversity.ac.in?subject=Hiring Inquiry – Portfolio&body=Hello Md Yusuf,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
+    href: "mailto:24sampadaagutale24@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Sampada,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
   },
-  ctaResume: { text: "Download Resume", href: "/Md_Yusuf_Resume_2026.pdf" },
+  ctaResume: { text: "Download Resume", href: "/Sampada_Agutale_Resume.pdf" },
 };
 
 export const aboutContent = {
   heading: "Hello!",
-  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Md Yusuf</span>, an aspiring software engineer based in Bhopal, India, dedicated to crafting clean, functional, and highly scalable full-stack applications.`,
-  techStack: ["Java", "Spring Boot", "MERN Stack"],
+  bio: `I am a <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Software Engineer</span> focused on building scalable web applications, integrating intelligent AI models, and developing full-stack IoT solutions. By combining robust backend development with real-time data automation, I design end-to-end applications that solve complex, real-world problems. From engineering edge inference pipelines to optimizing cloud telemetry systems, I thrive on writing clean, impactful code. Let's build software that bridges digital intelligence with physical systems.`,
+  techStack: ["ESP32", "LoRaWAN", "ThingsBoard"],
 };
 
 export const skillsContent = {
   badge: "My Process",
-  heading: "Here's how I turn ideas into real-world applications",
+  heading: "Here's how I turn ideas into real-world systems",
   description:
-    "I follow a structured, creative, and highly technical approach to turn ideas into robust full-stack applications.",
+    "I follow a structured, hardware-aware, and highly technical approach to turn sensor data, AI models, and APIs into robust end-to-end applications.",
   cards: [
     {
       number: "01",
       title: "Research",
-      text: "I start by understanding goals, user requirements, and technical constraints to lay a rock-solid foundation for the project.",
+      text: "I start by understanding the field constraints, data sources, and communication requirements to lay a rock-solid foundation for the system.",
     },
     {
       number: "02",
       title: "Design",
-      text: "Crafting clean architecture, intuitive interfaces, and pixel-perfect wireframes that guarantee an engaging and accessible user experience.",
+      text: "Crafting system architecture, edge pipelines, and dashboard wireframes that guarantee reliable telemetry and an intuitive operator experience.",
     },
     {
       number: "03",
       title: "Develop",
-      text: "Building scalable backends and responsive frontends using modern tech stacks and best practices.",
+      text: "Building firmware on ESP32, Node-RED flows, ThingsBoard rule chains, and Edge AI models with YOLOv5/MobileNetv3 via TensorFlow Lite.",
     },
     {
       number: "04",
       title: "Deploy",
-      text: "Rigorous testing, performance optimization, and seamless deployment to cloud infrastructure, followed by ongoing support.",
+      text: "Rigorous testing, false-alarm reduction, and seamless deployment over LoRaWAN gateways, followed by ongoing monitoring and tuning.",
     },
   ],
   endText: "Ready to ship!",
 };
 
-// Brand New Technical Skills Data
 export const technicalSkills = {
   categories: [
     {
-      title: "Programming Languages",
+      title: "Languages",
       skills: [
-        { name: "Java", level: 90 },
-        { name: "C++", level: 85 },
-        { name: "Python", level: 75 }
-      ]
+        { name: "Python", level: 90 },
+        { name: "JavaScript", level: 85 },
+        { name: "HTML", level: 92 },
+        { name: "CSS", level: 88 },
+        { name: "SQL", level: 82 },
+      ],
     },
     {
-      title: "Full Stack",
+      title: "Frameworks & Web",
       skills: [
-        { name: "MERN Stack", level: 90 },
-        { name: "HTML", level: 95 },
-        { name: "CSS", level: 90 },
-        { name: "JavaScript", level: 92 }
-      ]
+        { name: "React.js", level: 85 },
+        { name: "Node.js", level: 82 },
+        { name: "MongoDB", level: 80 },
+        { name: "TypeScript", level: 70 },
+      ],
     },
     {
-      title: "Backend",
+      title: "IoT Platforms & Protocols",
       skills: [
-        { name: "Spring Boot", level: 88 },
-        { name: "FastAPI", level: 75 },
-        { name: "REST APIs", level: 90 }
-      ]
+        { name: "ThingsBoard", level: 90 },
+        { name: "Node-RED", level: 88 },
+        { name: "MQTT", level: 92 },
+        { name: "AWS IoT Core", level: 78 },
+      ],
     },
     {
-      title: "Databases",
+      title: "Embedded & Hardware",
       skills: [
-        { name: "MongoDB", level: 88 },
-        { name: "MySQL", level: 85 },
-        { name: "Firebase", level: 80 }
-      ]
+        { name: "ESP32", level: 88 },
+        { name: "Raspberry Pi", level: 82 },
+        { name: "LoRaWAN", level: 85 },
+        { name: "Arduino IDE", level: 85 },
+      ],
     },
     {
-      title: "Tools & Automation",
+      title: "Edge AI & ML",
       skills: [
-        { name: "Git & GitHub", level: 90 },
-        { name: "VS Code", level: 95 },
-        { name: "Postman", level: 88 },
-        { name: "n8n", level: 82 },
-        { name: "MongoDB Compass", level: 85 },
-        { name: "Antigravity", level: 80 },
-        { name: "Codex", level: 75 }
-      ]
+        { name: "OpenCV", level: 88 },
+        { name: "YOLOv5", level: 82 },
+        { name: "MobileNetv3", level: 78 },
+        { name: "TensorFlow Lite", level: 80 },
+      ],
     },
     {
-      title: "Computer Science Concepts",
+      title: "Tools & Analytics",
       skills: [
-        { name: "Data Structures", level: 88 },
-        { name: "Algorithms", level: 85 },
-        { name: "DBMS", level: 86 },
-        { name: "OOP", level: 90 },
-        { name: "Software Engineering", level: 84 }
-      ]
-    }
-  ]
+        { name: "Git & GitHub", level: 88 },
+        { name: "VS Code", level: 92 },
+        { name: "Tableau", level: 78 },
+        { name: "Power BI", level: 78 },
+      ],
+    },
+  ],
 };
 
-// Brand New Content Creation Data
 export const contentCreation = {
-  badge: "Cinematic Content",
-  heading: "Creative Direction & Cinematic Edits",
-  description: "Beyond coding, I craft visual stories with premium editing, color grading, and creative pacing.",
+  badge: "Personal Pursuits",
+  heading: "Personal Pursuits & Creative Outlets",
+  description: "Beyond software engineering, I channel my problem-solving energy into structured lifestyle creation, creative culinary chemistry, and digital publishing.",
   categories: [
     {
-      title: "Cinematic Reels",
-      description: "Visual stories crafted with cinematic lighting, premium color grading, and high-impact sound design.",
-      stats: "50+ Reels Created",
-      icon: "🎥"
+      title: "Artisanal Baking",
+      description: "Exploring the science of pastry mechanics, flavor profiling, and precise temperature manipulation. Blending technical accuracy with creative design to engineer distinct culinary presentations.",
+      stats: "Creative Chemistry",
+      icon: "🥐",
     },
     {
-      title: "Travel Videos",
-      description: "Immersive travel vlogs and aesthetic edits capturing cultures, landscapes, and visual rhythms.",
-      stats: "15+ Countries/Cities",
-      icon: "✈️"
+      title: "Digital Publishing & Archival Writing",
+      description: "Curating a multi-niche digital publication focusing on intersections of travel documentation, technical growth, structural physical fitness, and holistic wellness ecosystems.",
+      stats: "Lifestyle & Tech Insights",
+      icon: "📚",
     },
-    {
-      title: "Educational Reels",
-      description: "Fast-paced tech tutorials and educational content designed to simplify coding and software engineering.",
-      stats: "100k+ Views",
-      icon: "🧠"
-    },
-    {
-      title: "My Own Creative Edits",
-      description: "Experimental transitions, 3D overlays, and trendsetting visual effects that push creative bounds.",
-      stats: "Personal Projects",
-      icon: "⚡"
-    }
-  ]
+  ],
 };
 
-// Brand New Leadership Data
 export const leadershipList = [
   {
-    title: "IEEE Madhya Pradesh Section (Social Media Team)",
-    description: "Managed and coordinated digital content, driving audience engagement and designing interactive visual campaigns for tech events.",
-    role: "Social Media Coordinator",
-    badge: "Volunteer"
+    title: "Project Team Lead — AI-Powered Wildlife Detection System",
+    description: "Led a multi-disciplinary team building an AI-based detection system for real-time threat monitoring, coordinating dataset curation, model training, and edge inference validation.",
+    role: "Team Lead",
+    badge: "Leadership",
   },
   {
-    title: "Team Coordinator – Go-Kart International Racing 2K25",
-    description: "Led multi-disciplinary teams in project management, budget control, and logistics coordination for a high-profile international racing event.",
-    role: "Team Coordinator",
-    badge: "Leadership"
+    title: "Software Development Intern — SenseLive Technologies, Nagpur",
+    description: "Completed a 6-month internship developing real-time monitoring dashboards, backend automation flows, and telemetry pipelines for industrial IoT systems serving leading enterprises.",
+    role: "Software Development Intern",
+    badge: "Industry",
   },
   {
-    title: "5-Day MOE IDE Bootcamp, Roorkee",
-    description: "Participated in an intensive Innovation, Design, and Entrepreneurship Bootcamp organized by the Ministry of Education at IIT Roorkee.",
-    role: "Bootcamp Graduate",
-    badge: "Innovation"
+    title: "Project Progress Seminar — DIC Department, GHRCE",
+    description: "Presented the wildlife detection system at the Project Progress Seminar under the guidance of Prof. Komal Kumbhare, Assistant Professor DIC.",
+    role: "Presenter",
+    badge: "Academic",
   },
-  {
-    title: "Hosted INFORIA Tech Summit Hackathon",
-    description: "Organized and hosted the flagship hackathon, managing registrations, mentoring participant teams, and coordinating judge evaluations.",
-    role: "Hackathon Organizer",
-    badge: "Co-Curricular"
-  },
-  {
-    title: "Event Coordinator & Anchoring – INFORIA 2K25",
-    description: "Coordinated technical events and served as the main stage anchor, speaking in front of large crowds and managing the summit flow.",
-    role: "Stage Anchor & Coordinator",
-    badge: "Public Speaking"
-  }
 ];
 
-// Brand New Internships Data
 export const internshipsList = [
   {
-    organization: "Netlink, Bhopal",
-    role: "Data Analytics & BI Tools Intern",
-    duration: "June 2025 - August 2025",
-    skills: ["Data Analytics", "Business Intelligence", "Dashboard Design", "Data Modeling"],
-    tech: ["Lumenore", "MySQL", "Excel", "BI Tools"]
+    organization: "SenseLive Technologies, Nagpur",
+    role: "Software Development Intern",
+    duration: "Dec 2025 - Jun 2026 (6 Months)",
+    skills: ["Backend Automation Flows", "Telemetry Calculation & Scaling", "Threshold Optimization Scripts", "False-Alarm Elimination", "API Integration"],
+    tech: ["Node-RED", "ThingsBoard IoT Platform", "MQTT Protocol", "HTML", "CSS", "JavaScript", "SQL"],
   },
   {
-    organization: "Canva",
-    role: "Visual Content Creator & Designer",
-    duration: "May 2024 - June 2024",
-    skills: ["Visual Designing", "Poster Design", "Team Branding", "Asset Creation"],
-    tech: ["Canva Pro", "Figma", "Canva Design Suite"]
+    organization: "Lybronix Technologies, Nagpur",
+    role: "Software Engineering Intern",
+    duration: "Oct 2025 - Nov 2025 (1 Month)",
+    skills: ["Industry Exposure", "Software Testing", "Frontend Modularization", "Responsive UI", "Cross-Functional Collaboration"],
+    tech: ["HTML", "CSS", "JavaScript", "Frontend Modularization"],
   },
-  {
-    organization: "CollegeTips.in",
-    role: "Web Development Intern",
-    duration: "1 Month (Offline)",
-    skills: ["Frontend Development", "Responsive Layouts", "API Testing", "Web Performance"],
-    tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap"]
-  }
-];
-
-// Brand New Soft Skills Data
-export const softSkillsList = [
-  { name: "Leadership", icon: "👑", desc: "Guiding teams, managing tasks, and driving project completion with shared vision." },
-  { name: "Public Speaking", icon: "🎤", desc: "Confident stage presence, anchoring summits, and delivering articulate technical ideas." },
-  { name: "Team Collaboration", icon: "🤝", desc: "Collaborating across fields, building racing carts, and engineering code in sync." },
-  { name: "Communication", icon: "💬", desc: "Clear, concise, and structured interactions in both business and technical contexts." },
-  { name: "Problem Solving", icon: "🧩", desc: "Breaking down complex engineering tasks into clean, logical, and modular pieces." },
-  { name: "Adaptability", icon: "🌟", desc: "Quick to pick up new frameworks like FastAPI, Spring Boot, or automation tools like n8n." },
-  { name: "Creativity", icon: "🎨", desc: "Blending cinematic aesthetics with software structure to build premium experiences." },
-  { name: "Time Management", icon: "⏰", desc: "Balancing B.Tech studies, event hosting, and developing robust software platforms." }
 ];
 
 export const projects = [
   {
-    id: "foodmesh",
+    id: "wildlife-detection",
     number: "01",
     badge: "🚀 Flagship Project",
-    title: "FoodMesh",
+    title: "AI-Powered Wildlife Detection System",
     description:
-      "FoodMesh — An enterprise-grade multi-tenant restaurant management and food ordering SaaS platform inspired by UrbanPiper. It enables restaurants to manage multiple outlets, menus, inventory, customers, staff, and orders through a scalable architecture with secure authentication, role-based access control, and real-time operations. Built with React, Next.js, NestJS, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Kubernetes, and AWS.",
+      "A Python + OpenCV computer-vision system for real-time threat detection, achieving up to 95% detection accuracy. The work centres on dataset curation and rigorous image preprocessing — denoising, contrast tuning, and brightness normalisation — to harden the model against challenging field conditions. Edge inference runs on lightweight deep learning models, YOLOv5 and MobileNetv3, deployed via TensorFlow Lite for low-latency on-device prediction. An automated alert pipeline handles event monitoring, dashboard integration, and response tracking; an asynchronous LoRaWAN notification layer with a buzzer simply delivers community-facing alerts at the tail of the pipeline.",
     techTags: [
-      "React",
-      "Next.js",
-      "NestJS",
-      "PostgreSQL",
-      "Redis",
-      "Kafka",
-      "Elasticsearch",
-      "Docker",
-      "Kubernetes",
-      "AWS",
+      "Python",
+      "OpenCV",
+      "YOLOv5",
+      "MobileNetv3",
+      "TensorFlow Lite",
+      "Google Colab",
+      "LoRaWAN",
     ],
     links: {
-      github: "https://github.com/ersamirsingh/UrbanPiper",
+      github: "#",
       demo: null,
     },
     isFlagship: true,
   },
   {
-    id: "karigar",
+    id: "solar-analytics-console",
     number: "02",
     badge: null,
-    title: "Karigar",
+    title: "Industrial Solar Analytics & Generation Console",
     description:
-      "A platform connecting local skilled workers with customers, featuring real-time search, worker profiles, and booking management with full database integration.",
-    techTags: ["React", "Node.js", "MongoDB", "Express", "REST API"],
+      "A real-time and cloud-connected solar monitoring console that collects, processes, and visualises solar generation data — energy generation, power output, voltage, and system performance — through interactive dashboards. Node-RED flows and ThingsBoard telemetry pipelines handle data acquisition and alerting, while AWS IoT Core, AWS Lambda, and DynamoDB power a cloud analytics layer for fault detection, predictive maintenance, and remote performance insights.",
+    techTags: [
+      "ThingsBoard",
+      "Node-RED",
+      "MQTT",
+      "AWS IoT Core",
+      "AWS Lambda",
+      "DynamoDB",
+      "HTML",
+      "CSS",
+      "JavaScript",
+    ],
     links: {
-      github: "https://github.com/mdyusuf0/Karigar",
-      frontendDemo: "https://karigar-frontend.onrender.com",
-      backendApi: "https://karigar-zny2.onrender.com",
+      github: "#",
+      demo: null,
     },
     isFlagship: false,
   },
   {
-    id: "sentiment-analysis",
+    id: "water-lifecycle-dashboard",
     number: "03",
     badge: null,
-    title: "AI-Powered Sentiment Analysis",
+    title: "Full-Stack Industrial Water Lifecycle Dashboard",
     description:
-      "A full-stack web application that analyzes citizen feedback using Artificial Intelligence to classify sentiments as positive, negative, or neutral. Features a responsive React frontend, a Node.js backend, MongoDB for data storage, and n8n automation for workflow orchestration — enabling real-time insights and efficient feedback management.",
-    techTags: ["React", "Node.js", "MongoDB", "n8n", "AI/ML", "REST API"],
+      "A full-stack industrial water lifecycle monitoring dashboard that tracks water flow, consumption, and quality telemetry across distributed plant nodes. Built with a React frontend, Node.js APIs, and MongoDB storage, it ingests telemetry through MQTT and visualises lifecycle analytics, leak alerts, and usage reporting — enabling proactive maintenance and efficient resource planning.",
+    techTags: [
+      "React.js",
+      "Node.js",
+      "MongoDB",
+      "ThingsBoard",
+      "Node-RED",
+      "MQTT",
+      "REST API",
+    ],
     links: {
-      github: "#", // Update when available
+      github: "#",
+      demo: null,
+    },
+    isFlagship: false,
+  },
+  {
+    id: "thermal-monitoring-console",
+    number: "04",
+    badge: null,
+    title: "Real-Time Thermal Monitoring & Sensor Analytics Console",
+    description:
+      "A real-time thermal and sensor analytics console for industrial equipment health monitoring. ESP32 nodes stream temperature and electrical sensor readings over MQTT into Node-RED and ThingsBoard, where rule chains apply threshold logic and stability checks to eliminate false alarms. Custom dashboards surface live thermal trends, anomaly flags, and historical analytics for predictive maintenance.",
+    techTags: [
+      "ESP32",
+      "Node-RED",
+      "ThingsBoard",
+      "MQTT",
+      "IoT Gateway",
+      "Sensor Analytics",
+      "SQL",
+    ],
+    links: {
+      github: "#",
     },
     isFlagship: false,
   },
@@ -299,57 +287,41 @@ export const projects = [
 export const certificates = {
   featured: [
     {
-      name: "Oracle Cloud Infrastructure 2025",
-      issuer: "Oracle",
+      name: "Certificate of Business Ethics",
+      issuer: "NPTEL 2026",
+      icon: "📜",
+    },
+    {
+      name: "Mathematical Foundation of Machine Learning",
+      issuer: "Udemy",
+      icon: "🧮",
+    },
+    {
+      name: "Google Cloud Gen AI Certificate",
+      issuer: "Google Cloud",
       icon: "☁️",
     },
-    {
-      name: "Programming in Java (94%)",
-      issuer: "NPTEL",
-      icon: "☕",
-    },
-    {
-      name: "C Programming & Assembly Language",
-      issuer: "NPTEL",
-      icon: "⚙️",
-    },
-    {
-      name: "Technology Job Simulation",
-      issuer: "Deloitte",
-      icon: "💼",
-    },
-    {
-      name: "Career Edge – IT Primer",
-      issuer: "TCS iON",
-      icon: "🎓",
-    },
-    {
-      name: "Fundamentals of BI & Analytics",
-      issuer: "Lumenore",
-      icon: "📊",
-    },
   ],
-  viewAllUrl:
-    "https://drive.google.com/file/d/1ObdGWtVSx8SsfR4AcbCySSd9LFXcAs9f/view?usp=sharing",
+  viewAllUrl: "#",
 };
 
 export const education = {
-  degree: "B.Tech – Computer Science & Engineering",
-  institution: "IES College of Technology (RGPV)",
-  cgpa: "8.35",
-  graduation: "2027",
-  twelfth: "12th Science – 81%",
-  tenth: "10th CBSE – 70%",
+  degree: "B.Tech — Computer Science & Engineering (Internet of Things)",
+  institution: "G.H. Raisoni College of Engineering, Nagpur",
+  cgpa: "8.0",
+  graduation: "Jun 2026",
+  twelfth: "12th Science",
+  tenth: "10th",
 };
 
 export const footerContent = {
   taglines: [
-    "Software Engineering & Web Dev",
-    "Java · Spring Boot · React",
-    "Full Stack Applications",
+    "Software Engineering",
+    "Web Apps · AI · Full-Stack IoT",
+    "Real-Time Monitoring Systems",
   ],
-  credential: "B.Tech CSE · CGPA 8.35",
-  copyright: `© ${new Date().getFullYear()} Md Yusuf | Built with React`,
+  credential: "B.Tech CSE (IoT) · GHRCE Nagpur",
+  copyright: `© ${new Date().getFullYear()} Sampada Agutale | Built with React`,
 };
 
 // EmailJS Configuration
@@ -359,3 +331,14 @@ export const emailjsConfig = {
   templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "YOUR_EMAILJS_TEMPLATE_ID",
   publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || "YOUR_EMAILJS_PUBLIC_KEY",
 };
+
+export const softSkillsList = [
+  { name: "Leadership", icon: "👑", desc: "Led multi-disciplinary teams on the AI-powered wildlife detection system, coordinating dataset, model, and validation tracks." },
+  { name: "Problem Solving", icon: "🧩", desc: "Designed threshold optimization and stability scripts to eliminate false data alarms across industrial dashboards." },
+  { name: "Team Collaboration", icon: "🤝", desc: "Collaborated across frontend, backend, and analytics tracks at SenseLive and Lybronix." },
+  { name: "Communication", icon: "💬", desc: "Presented project progress seminars and coordinated with industry and academic guides." },
+  { name: "Adaptability", icon: "🌟", desc: "Quick to pick up new IoT platforms, edge frameworks, and cloud analytics pipelines." },
+  { name: "Creativity", icon: "🎨", desc: "Blending culinary chemistry and digital publishing with software structure to build premium experiences." },
+  { name: "Attention to Detail", icon: "🔍", desc: "Validated telemetry payloads, scaling factors, and alarm stability logic for industrial systems." },
+  { name: "Time Management", icon: "⏰", desc: "Balancing B.Tech studies, internship deliverables, and project deadlines." },
+];
